@@ -170,6 +170,26 @@ Aplicação web com foco em funcionalidades modernas de produto e integração c
 
 ---
 
+### 🟡 📊 Sistema-Zartic
+
+**Sistema interno de gestão da Zartic para centralizar clientes, atendimentos do Auvo/AuvoDesk, revisões técnicas, relatórios mensais, processos internos e recrutamento.**
+
+**Backend:** Node.js 22 · Fastify 5 · TypeScript · Zod · OpenAPI/Swagger · PostgreSQL 16 · Drizzle ORM · Redis · argon2id · AES-256-GCM
+**Front:** Vite 8 · React 19 · TypeScript
+**Testes:** Vitest · PGlite
+
+🚧 **Status:** F07: Teste-E2E e Acessibilidades — indo para F08: Corte e Desligamento
+
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Wdenberg/Sistema-Zartic?style=social" alt="Estrelas" />
+  <img src="https://img.shields.io/github/forks/Wdenberg/Sistema-Zartic?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Wdenberg/Sistema-Zartic" alt="Issues" />
+</p>
+
+[🔗 Repositório](https://github.com/Wdenberg/Sistema-Zartic)
+
+---
+
 ## 📌 Como desenvolvo
 
 ```text
