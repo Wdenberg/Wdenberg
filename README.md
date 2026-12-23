@@ -11,6 +11,21 @@
   <img src="https://github.com/Wdenberg/Wdenberg/blob/main/profile-banner.jpg?raw=true" alt="Wdenberg Ramos" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Wdenberg&label=Visitas+ao+perfil&color=0e75b6&style=for-the-badge" alt="Visitor Badge" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Wdenberg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wdenberg&theme=tokyonight&hide_border=true&layout=compact" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Wdenberg&theme=tokyonight&margin-w=15&margin-h=15&column=6" alt="Troféus do GitHub" />
+</p>
+
 ---
 
 ## 🚀 Sobre Mim
@@ -251,6 +266,25 @@ Aplicação web com foco em funcionalidades modernas de produto e integração c
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Wdenberg&theme=tokyonight&hide_border=true" />
 </p>
+
+---
+
+## 📝 Últimos posts no blog
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+> *Configure sua ação de RSS (ex: `gautamkrishnar/blog-post-workflow`) para exibir seus últimos posts automaticamente aqui.*
+
+---
+
+## 🧠 O que estou aprendendo agora
+
+* 📖 Arquitetura de software e Design Patterns
+* 🔗 Mensageria avançada com RabbitMQ / Spring AMQP
+* 🧪 Testes de integração com Testcontainers
+* 📱 React Native com Expo Router
+* ☕ Java 21+ e Spring Boot 3
 
 ---
 
