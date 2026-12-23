@@ -249,11 +249,10 @@ Aplicação web com foco em funcionalidades modernas de produto e integração c
 
 ## 🎓 Formação e Certificações
 
-* 🎓 [Sua graduação/curso] — [Instituição] — [Ano de conclusão/previsão]
-* 📜 [Nome da certificação] — [Emissora] — [Ano]
+* 🎓 Análise e Desenvolvimento de Sistemas — Uninassau — 2027 (previsão)
 * 📜 [Nome da certificação] — [Emissora] — [Ano]
 
-> Preencha esta seção com sua formação acadêmica e certificações relevantes.
+> Adicione suas certificações aqui conforme for concluindo.
 
 ---
 
