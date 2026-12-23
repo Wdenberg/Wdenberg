@@ -251,6 +251,7 @@ Aplicação web com foco em funcionalidades modernas de produto e integração c
 
 * 🎓 Análise e Desenvolvimento de Sistemas — Uninassau — 2027 (previsão)
 * 📜 B7web Full Stack — B7web — 2026
+* 📜 Java Full — Nelio Alves — 2026
 
 > Adicione suas certificações aqui conforme for concluindo.
 
