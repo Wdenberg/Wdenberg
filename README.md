@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/Wdenberg/Wdenberg/blob/main/unnamed.jpg?raw=true" alt="Wdenberg Ramos" width="100%">
+  <img src="https://github.com/Wdenberg/Wdenberg/blob/main/profile-banner.jpg?raw=true" alt="Wdenberg Ramos" width="100%">
 </p>
 
 ---
@@ -76,11 +76,17 @@ Meu foco é transformar problemas de negócio em soluções de software organiza
 
 ## ⭐ Projetos em Destaque
 
-### 🏆 SalonBooking API
+### 🟢 🏆 SalonBooking API
 
 **Java 25 · Spring Boot · Spring Security · PostgreSQL · Flyway · RabbitMQ · Docker · Testcontainers**
 
 Backend em desenvolvimento para gestão de salões e agendamentos, com foco em arquitetura modular, segurança, persistência, mensageria, cache, testes e observabilidade.
+
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Wdenberg/api_salonbooking?style=social" alt="Estrelas" />
+  <img src="https://img.shields.io/github/forks/Wdenberg/api_salonbooking?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Wdenberg/api_salonbooking" alt="Issues" />
+</p>
 
 🚧 **Status:** Fase 10 de 16
 
@@ -88,7 +94,7 @@ Backend em desenvolvimento para gestão de salões e agendamentos, com foco em a
 
 ---
 
-### ⛪ IEADALPE — Plataforma Digital
+### 🟡 ⛪ IEADALPE — Plataforma Digital
 
 **Ecossistema composto por Backend + Web + Mobile**
 
@@ -98,13 +104,19 @@ Backend em desenvolvimento para gestão de salões e agendamentos, com foco em a
 
 Plataforma digital integrada para gestão de usuários, obreiros, notícias, documentos e processos administrativos, com aplicações Web e Mobile.
 
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Wdenberg/ieadalpe-api?style=social" alt="Estrelas" />
+  <img src="https://img.shields.io/github/forks/Wdenberg/ieadalpe-api?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Wdenberg/ieadalpe-api" alt="Issues" />
+</p>
+
 [🔗 API](https://github.com/Wdenberg/ieadalpe-api)
 [🔗 Web](https://ieadalpe.vercel.app/)
 [🔗 Mobile](https://github.com/Wdenberg/Ieadalpe-app-ReactNative)
 
 ---
 
-### ✅ TaskFlow — Ecossistema de Gestão de Tarefas
+### 🟢 ✅ TaskFlow — Ecossistema de Gestão de Tarefas
 
 **Backend + Web + Mobile**
 
@@ -114,27 +126,45 @@ Plataforma digital integrada para gestão de usuários, obreiros, notícias, doc
 
 Ecossistema completo para gerenciamento de tarefas, com autenticação, integração com API REST, aplicação Web e aplicativo Mobile.
 
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Wdenberg/task_api?style=social" alt="Estrelas" />
+  <img src="https://img.shields.io/github/forks/Wdenberg/task_api?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Wdenberg/task_api" alt="Issues" />
+</p>
+
 [🔗 Backend](https://github.com/Wdenberg/task_api)
 [🔗 Web](https://github.com/Wdenberg/flow-taskly)
 [🔗 Mobile](https://github.com/Wdenberg/TasksFlowApp)
 
 ---
 
-### 🍰 DoceGestão API
+### 🟡 🍰 DoceGestão API
 
 **Java · Spring Boot · PostgreSQL · Modular Monolith · Clean Architecture · JWT**
 
 Backend para gestão de confeitaria com foco em regras de negócio, custos, formação de preços, catálogo, insumos e pedidos.
 
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Wdenberg/DoceGestaoAPI?style=social" alt="Estrelas" />
+  <img src="https://img.shields.io/github/forks/Wdenberg/DoceGestaoAPI?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Wdenberg/DoceGestaoAPI" alt="Issues" />
+</p>
+
 [🔗 Repositório](https://github.com/Wdenberg/DoceGestaoAPI)
 
 ---
 
-### 🤖 Apron AI Hub
+### 🟢 🤖 Apron AI Hub
 
 **TypeScript · React · Supabase · Vite · Vitest**
 
 Aplicação web com foco em funcionalidades modernas de produto e integração com serviços backend.
+
+<p align="left">
+  <img src="https://img.shields.io/github/stars/Wdenberg/apron-ai-hub?style=social" alt="Estrelas" />
+  <img src="https://img.shields.io/github/forks/Wdenberg/apron-ai-hub?style=social" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Wdenberg/apron-ai-hub" alt="Issues" />
+</p>
 
 [🔗 Repositório](https://github.com/Wdenberg/apron-ai-hub)
 
@@ -178,6 +208,17 @@ Aplicação web com foco em funcionalidades modernas de produto e integração c
 * 🐳 Trabalhando com Docker e automação de CI/CD
 * 📱 Evoluindo aplicações React Native
 * ☕ Aprofundando desenvolvimento backend com Java e Spring Boot
+* 🕒 Última atualização do perfil: <!--LAST_UPDATED-->
+
+---
+
+## 🎓 Formação e Certificações
+
+* 🎓 [Sua graduação/curso] — [Instituição] — [Ano de conclusão/previsão]
+* 📜 [Nome da certificação] — [Emissora] — [Ano]
+* 📜 [Nome da certificação] — [Emissora] — [Ano]
+
+> Preencha esta seção com sua formação acadêmica e certificações relevantes.
 
 ---
 
