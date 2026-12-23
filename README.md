@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/Wdenberg/Wdenberg/blob/main/profile-banner.jpg?raw=true" alt="Wdenberg Ramos" width="100%">
+  <img src="https://github.com/Wdenberg/Wdenberg/blob/main/profile-signature.svg?raw=true" alt="Wdenberg Ramos — Full Stack + IA" width="100%">
 </p>
 
 <p align="center">
